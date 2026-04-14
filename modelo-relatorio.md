@@ -2,13 +2,13 @@
 
 Data: 14 de abril de 2026
 Empresa: Abstergo Industries
-Responsável: Anderson Silva
+Responsável: Anderson Castro
 
 ---
 
 ## Introdução
 
-Este relatório apresenta o processo de implementação de ferramentas na empresa **Abstergo Industries**, realizado por **Anderson Silva**. O objetivo do projeto foi elencar 3 serviços AWS com a finalidade de realizar diminuição de custos imediatos, otimizar a infraestrutura de TI e aumentar a escalabilidade operacional da organização.
+Este relatório apresenta o processo de implementação de ferramentas na empresa **Abstergo Industries**, realizado por **Anderson Castro**. O objetivo do projeto foi elencar 3 serviços AWS com a finalidade de realizar diminuição de custos imediatos, otimizar a infraestrutura de TI e aumentar a escalabilidade operacional da organização.
 
 ---
 
@@ -71,5 +71,5 @@ Recomenda-se a continuidade da utilização das ferramentas implementadas e a bu
 
 Assinatura do Responsável pelo Projeto:
 
-**Anderson Silva**
+**Anderson Castro**
 Analista de Operações Sênior — Abstergo Industries
